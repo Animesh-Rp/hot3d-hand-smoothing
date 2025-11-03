@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "timestamp": "2025-10-25T02:40:20.824428",
+    "num_clips": 5,
+    "num_experiments": 5,
+    "smoothing_params": {
+      "savitzky_golay": {
+        "window_length": 5,
+        "polyorder": 2
+      },
+      "one_euro": {
+        "freq": 30.0,
+        "mincutoff": 1.0,
+        "beta": 0.007,
+        "dcutoff": 1.0
+      }
+    }
+  },
+  "results": [
+    {
+      "clip_name": "clip-001849",
+      "clip_index": 0,
+      "frame_range": {
+        "start": 0,
+        "end": 150,
+        "step": 1,
+        "num_frames": 150
+      },
+      "raw": {
+        "mean_velocity": 0.00413465267047286,
+        "std_velocity": 0.0032993247732520103,
+        "mean_jerk": 0.0010918561602011323,
+        "smoothness_index": 0.7979690432548523
+      },
+      "savitzky_golay": {
+        "mean_velocity": 0.0041035558097064495,
+        "std_velocity": 0.0033034179359674454,
+        "mean_jerk": 0.0008724836516194046,
+        "smoothness_index": 0.8050135374069214,
+        "jerk_reduction_pct": 20.091707229614258
+      },
+      "one_euro": {
+        "mean_velocity": 0.002882939763367176,
+        "std_velocity": 0.002197005320340395,
+        "mean_jerk": 0.0002558808191679418,
+        "smoothness_index": 0.7620711922645569,
+        "jerk_reduction_pct": 76.56460571289062
+      },
+      "timestamp": "2025-10-25T02:40:19.543647"
+    },
+    {
+      "clip_name": "clip-001850",
+      "clip_index": 1,
+      "frame_range": {
+        "start": 0,
+        "end": 150,
+        "step": 1,
+        "num_frames": 150
+      },
+      "raw": {
+        "mean_velocity": 0.004591360688209534,
+        "std_velocity": 0.0041648312471807,
+        "mean_jerk": 0.0009795123478397727,
+        "smoothness_index": 0.9071017503738403
+      },
+      "savitzky_golay": {
+        "mean_velocity": 0.0045757838524878025,
+        "std_velocity": 0.0041573685593903065,
+        "mean_jerk": 0.0007775117992423475,
+        "smoothness_index": 0.9085587859153748,
+        "jerk_reduction_pct": 20.622562408447266
+      },
+      "one_euro": {
+        "mean_velocity": 0.003378490451723337,
+        "std_velocity": 0.0029336700681596994,
+        "mean_jerk": 0.0002451134205330163,
+        "smoothness_index": 0.8683375120162964,
+        "jerk_reduction_pct": 74.9759750366211
+      },
+      "timestamp": "2025-10-25T02:40:19.702049"
+    },
+    {
+      "clip_name": "clip-001851",
+      "clip_index": 2,
+      "frame_range": {
+        "start": 0,
+        "end": 150,
+        "step": 1,
+        "num_frames": 150
+      },
+      "raw": {
+        "mean_velocity": 0.0032730570528656244,
+        "std_velocity": 0.004558260552585125,
+        "mean_jerk": 0.0006536695291288197,
+        "smoothness_index": 1.392661452293396
+      },
+      "savitzky_golay": {
+        "mean_velocity": 0.003256923984736204,
+        "std_velocity": 0.004562566988170147,
+        "mean_jerk": 0.0005425699055194855,
+        "smoothness_index": 1.4008822441101074,
+        "jerk_reduction_pct": 16.996299743652344
+      },
+      "one_euro": {
+        "mean_velocity": 0.0021793574560433626,
+        "std_velocity": 0.003355742432177067,
+        "mean_jerk": 0.00016678200336173177,
+        "smoothness_index": 1.5397852659225464,
+        "jerk_reduction_pct": 74.48527526855469
+      },
+      "timestamp": "2025-10-25T02:40:19.852184"
+    },
+    {
+      "clip_name": "clip-001852",
+      "clip_index": 3,
+      "frame_range": {
+        "start": 0,
+        "end": 150,
+        "step": 1,
+        "num_frames": 150
+      },
+      "raw": {
+        "mean_velocity": 0.010364014655351639,
+        "std_velocity": 0.0036196033470332623,
+        "mean_jerk": 0.0006545697106048465,
+        "smoothness_index": 0.3492472171783447
+      },
+      "savitzky_golay": {
+        "mean_velocity": 0.010360655374825,
+        "std_velocity": 0.0036239810287952423,
+        "mean_jerk": 0.0004806884389836341,
+        "smoothness_index": 0.3497830033302307,
+        "jerk_reduction_pct": 26.564210891723633
+      },
+      "one_euro": {
+        "mean_velocity": 0.008985408581793308,
+        "std_velocity": 0.002234585117548704,
+        "mean_jerk": 0.00020840637444052845,
+        "smoothness_index": 0.2486904263496399,
+        "jerk_reduction_pct": 68.16132354736328
+      },
+      "timestamp": "2025-10-25T02:40:20.006275"
+    },
+    {
+      "clip_name": "clip-001853",
+      "clip_index": 4,
+      "frame_range": {
+        "start": 0,
+        "end": 150,
+        "step": 1,
+        "num_frames": 150
+      },
+      "raw": {
+        "mean_velocity": 0.015309629961848259,
+        "std_velocity": 0.014494075439870358,
+        "mean_jerk": 0.0011954730143770576,
+        "smoothness_index": 0.946729302406311
+      },
+      "savitzky_golay": {
+        "mean_velocity": 0.015304549597203732,
+        "std_velocity": 0.014492623507976532,
+        "mean_jerk": 0.001051814528182149,
+        "smoothness_index": 0.9469487071037292,
+        "jerk_reduction_pct": 12.016874313354492
+      },
+      "one_euro": {
+        "mean_velocity": 0.01309289038181305,
+        "std_velocity": 0.010755102150142193,
+        "mean_jerk": 0.000448754639364779,
+        "smoothness_index": 0.8214460015296936,
+        "jerk_reduction_pct": 62.4621696472168
+      },
+      "timestamp": "2025-10-25T02:40:20.157937"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Hand Tracking Temporal Smoothing - Requirements
+# Python 3.10+
+
+# Core scientific computing
+numpy>=1.24.0
+scipy>=1.10.0
+matplotlib>=3.7.0
+
+# Deep learning (for UmeTrack forward kinematics)
+torch>=2.0.0
+
+# Jupyter for demo notebook
+jupyter>=1.0.0
+notebook>=6.5.0
+ipykernel>=6.22.0
+
+# Data handling
+pandas>=2.0.0
+
+# Optional: Testing
+pytest>=7.3.0
+pytest-cov>=4.0.0
+
